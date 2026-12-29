@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self' data:; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#f9f7fc">
+<title>التقارير التفاعلية | Reports</title>
+<meta name="description" content="تصفّح العروض التفاعلية. ابدأ بربط مطعم مع بيكابو وتابع رحلة الطلب من الدفع إلى التسليم.">
+<style>
+@font-face{font-family:Cairo;src:url('assets/Cairo.ttf') format('truetype');font-weight:200 1000;font-display:swap}
+*{box-sizing:border-box}
+:root{--ink:#251b3e;--violet:#6034a7;--line:#e1dcea}
+body{background:#faf9fc;color:var(--ink);font:16px/1.65 Cairo,Tahoma,sans-serif;margin:0}
+main,header,footer{max-width:1280px;margin:auto;width:88%}
+header{display:flex;align-items:center;justify-content:space-between;padding:clamp(18px,3.6vh,44px) 0;border-bottom:1px solid var(--line)}
+h1,h2,p{margin:0}h1{font-size:clamp(18px,2.1vw,32px);font-weight:800}
+.word{display:flex;align-items:center;gap:.48em;font-size:clamp(17px,1.65vw,25px);font-weight:800;letter-spacing:-.03em}
+svg{height:1.2em;width:1.2em;vertical-align:middle}
+.word svg{color:var(--violet);height:1.4em;width:1.4em}
+article{margin:clamp(30px,7vh,90px) 0 2em;background:#fff;display:grid;grid-template-columns:53fr 47fr;overflow:hidden;border:1px solid var(--line);border-radius:clamp(22px,2.15vw,36px);box-shadow:0 18px 62px #30175a09}
+.copy{padding:clamp(34px,4vw,72px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.eyebrow{font-size:clamp(14px,1.25vw,20px);color:var(--violet);font-weight:750;display:flex;align-items:center;gap:.75em}
+.eyebrow span{font-weight:400;color:#9588b0}
+h2{font-size:clamp(33px,4vw,63px);line-height:1.38;letter-spacing:-.02em;font-weight:820;margin:.42em 0 .3em}
+h2 span{color:var(--violet);display:block}
+p{max-width:28em;font-size:clamp(16px,1.33vw,21px);color:#5e586e}
+figure{margin:0;position:relative;min-height:clamp(370px,41vw,578px);background:#ecdeeb}
+img{position:absolute;inset:0;object-fit:cover;width:100%;height:100%}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:.55em;padding-top:clamp(24px,4.4vh,50px)}
+a{text-decoration:none;color:var(--violet);font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:.55em;border-radius:12px;padding:.63em 1.06em;min-height:45px;transition:background .2s}
+a:focus-visible{outline:3px solid #9773de;outline-offset:3px}
+.main{background:var(--violet);color:white}.main:hover{background:#452280}
+.second{border:1px solid #dbd0ea}.second:hover{background:#f5f0fc}
+.ref{text-decoration:underline;text-underline-offset:5px;font-size:.95em;padding-inline:.45em}
+.ref:hover{color:var(--ink)}
+footer{display:flex;justify-content:space-between;color:#6a6279;font-size:.92em;padding-bottom:30px;gap:1rem}
+@media(max-width:960px){.copy{padding:27px}nav{font-size:14px}a{padding:.6em .8em}}
+@media(max-width:760px){main,header,footer{width:91%}article{display:flex;flex-direction:column-reverse;margin:22px 0 18px}figure{min-height:0;aspect-ratio:1.5}img{object-position:center 46%}.copy{padding:22px}h2{font-size:clamp(31px,6vw,39px);margin:.26em 0}p{font-size:15px}footer{font-size:.8em}nav{padding-top:18px;gap:.45em}.ref{padding:.45em .15em}a{min-height:43px}}
+</style>
+</head>
+<body>
+<header><h1>التقارير التفاعلية</h1><div class="word" dir="ltr"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="2" y="3" width="28" height="26" rx="7" fill="currentColor"/><path d="M9 21v-6m7 6V10m7 11v-9" stroke="white" stroke-width="3" stroke-linecap="round"/></svg>Reports</div></header>
+<main>
+<article>
+<div class="copy"><div class="eyebrow" dir="ltr">NexOrder <span>×</span> Pickappo</div>
+<h2>تكامل بيكابو<span>ورحلة الطلب</span></h2>
+<p>جرّب ربط فرع مطعم، وتابع ما يظهر للكاشير والعميل من لحظة الدفع حتى تسليم الطلب أو إلغائه.</p>
+<nav aria-label="أقسام تقرير بيكابو">
+<a class="main" href="pickappo/">افتح العرض <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
+<a class="second" href="pickappo/#journey">رحلة الطلب</a><a class="ref" href="pickappo/#api">مرجع API</a>
+</nav></div>
+<figure><img width="1024" height="1024" src="assets/pickappo.png" alt="عامل مطعم يسلّم الطلب لمندوب التوصيل"></figure>
+</article>
+</main>
+<footer><span>جميع البيانات في هذا العرض تجريبية.</span><span>١٢ شريحة</span></footer>
+</body></html>
